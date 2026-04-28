@@ -1,0 +1,40 @@
+//OPERATORS
+//Arithmetic Operators
+let x = 10
+let y = 5
+let z = x + y
+let a = x - y
+let b = x * y
+let c = x / y + z - a
+let d = x % y
+
+// Solvings
+console.log(z)
+console.log(a)
+console.log(b)
+console.log(c)
+console.log(d)
+
+//Comparison Operators
+let e = x === y // strictly equal to
+let f = x !== y // not equal to
+let g = x > y   // greater than
+let h = x < y   // less than
+
+console.log(e)
+console.log(f)
+console.log(g)
+console.log(h)
+
+// ASSIGNMENT OPERATORS
+let i = 50
+let j = i += 5
+let l = i -= 10
+let m = i *= 2
+let n = i /= 5
+
+console.log(i)
+console.log(j)
+console.log(l)
+console.log(m)
+console.log(n)
